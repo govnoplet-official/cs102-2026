@@ -1,5 +1,15 @@
+# Зависимости homework03 (Conway's Game of Life).
+# Установка: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+
+# Графическая часть. Пакет pygame-ce предоставляет модуль pygame
+# и имеет готовые wheel'ы под новые версии Python.
+pygame-ce==2.5.8
+
+# Проверки, которые запускает CI (.github/workflows/cs102.yml)
 black==26.3.1
 isort==5.13.2
-mypy==1.11.2
 pylint==3.3.0
-pytest==9.0.3
+mypy==2.4.1
+
+# Тесты
+pytest==9.2.0

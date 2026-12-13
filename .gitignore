@@ -5,8 +5,16 @@ __pycache__/
 # Unit tests / coverage reports
 .coverage
 .cache
+.pytest_cache/
 coverage.xml
 
 # Mypy cache
 .mypy_cache/
 .idea/
+
+# Virtual environments
+.venv/
+
+# Local homework03 extras (not part of the submission)
+homework03/annotated_code.py
+homework03/report.md

@@ -1,0 +1,15 @@
+[MAIN]
+# pygame собран из C-расширений: astroid не видит pygame.init и pygame.quit.
+extension-pkg-allow-list=pygame
+
+# Прототип (life_proto.py) намеренно повторяет логику финальной версии
+# (life.py) — это два этапа одного задания, поэтому дублирование ожидаемо.
+# UI — тонкий абстрактный каркас, а у прототипа много атрибутов состояния.
+disable=
+    duplicate-code,
+    too-few-public-methods,
+    too-many-instance-attributes
+
+[FORMAT]
+# black в этом проекте запускается с -l 120 — держим лимит строки тем же.
+max-line-length=120

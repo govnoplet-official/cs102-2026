@@ -1,12 +1,11 @@
-# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
-
-# Unit tests / coverage reports
 .coverage
 .cache
+.pytest_cache/
 coverage.xml
-
-# Mypy cache
 .mypy_cache/
 .idea/
+.venv/
+homework03/annotated_code.py
+homework03/report.md
